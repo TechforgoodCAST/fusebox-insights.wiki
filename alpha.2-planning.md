@@ -12,10 +12,11 @@
 
 ### support messages
 
+- [ ] E support_messages to support in url
 - [ ] B Should not be able to view support messages if not project member #75
 - [ ] E Support messages can be completed #35
 - [ ] E Projects are created with a default set of support messages #34
-- [ ] E support_messages to support in url
+- [ ] E Support message styles & UX
 - [ ] E Help texts/eyelet.io
 
 ### generic
