@@ -1,8 +1,7 @@
 ## admin
 
-- plan for pre-alpha update issues on github
-- update release notes
-- rename repo
+- update v0.2.0-alpha.1 release notes
+- rename repo?
 
 ## misc
 
