@@ -38,7 +38,6 @@
 
 ## refactoring
 
-- R remove haml
 - R simplify historic migrations
 - R rework focus?
 - R project_members -> memberships
